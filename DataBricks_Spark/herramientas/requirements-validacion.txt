@@ -1,0 +1,7 @@
+# Entorno local de comprobación. No instalar en Databricks Runtime.
+nbformat==5.11.1
+pyspark==4.0.2
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+pyarrow==26.0.1
